@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+*.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# FastAPI / Local Cache
+f1_cache/
+*.sqlite
